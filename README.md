@@ -40,12 +40,12 @@ End-to-end personal projects: raw data → Python cleaning/ETL → SQL/BigQuery 
 
 | Project | The insight | Tools |
 |---|---|---|
-| 🌍 [**World's Passport Index**](https://hassanmojeed.pages.dev/project/projects) | Singapore ranks No.1 in 2025, yet India — 1.46bn people — ranks 82nd. Population is not passport power | Python, Power BI |
-| 📺 [**Traditional Media Analysis**](https://hassanmojeed.pages.dev/project/projects) | ₦454.1Bn Nigeria media spend, 2015–2019, built from **60 Excel files**. Radio fills the airwaves — press takes the budget | Python ETL, Power BI |
-| 🛒 [**E-commerce Sales Analysis**](https://hassanmojeed.pages.dev/project/projects) | ₦527M ordered on Jumia Nigeria in 10 days, only **42.8% delivered**. Where did the rest go? | Power BI, DAX |
-| 🥚 [**Food Prices Analysis**](https://hassanmojeed.pages.dev/project/projects) | Eggs held **₦44 for four years**, then doubled to ₦89 by May 2023 (NBS, 2017–2023) | Python, Power BI |
-| 🚗 [**Digital Campaign Analysis**](https://hassanmojeed.pages.dev/project/projects) | Kenya visited Autochek more than Nigeria; **77% of visits were mobile** | Power BI |
-| 💷 [**Sales Analysis**](https://hassanmojeed.pages.dev/project/projects) | £11.05M gross sales — wholesale alone is 47.4% | Excel, Power BI |
+| 🌍 [**World's Passport Index**](https://app.powerbi.com/view?r=eyJrIjoiZWQ5MzJhYWItOThlZS00MzkwLWJjNDYtZjNkNGZkMjA1NzdlIiwidCI6ImFlM2E5OTA2LTc4MWEtNDQ2YS1iZGI2LTYzNzdjMDllMmM2ZiIsImMiOjF9) | Singapore ranks No.1 in 2025, yet India — 1.46bn people — ranks 82nd. Population is not passport power | Python, Power BI |
+| 📺 [**Traditional Media Analysis**](https://app.powerbi.com/view?r=eyJrIjoiMTIyOTIxM2QtZDc4NS00OWRiLTg2ZWYtNWE5NjE2NjczOTIxIiwidCI6ImFlM2E5OTA2LTc4MWEtNDQ2YS1iZGI2LTYzNzdjMDllMmM2ZiIsImMiOjF9&pageName=ReportSection9cd2e28e3d778d507dd9) | ₦454.1Bn Nigeria media spend, 2015–2019, built from **60 Excel files**. Radio fills the airwaves — press takes the budget | Python ETL, Power BI |
+| 🛒 [**E-commerce Sales Analysis**](https://app.powerbi.com/view?r=eyJrIjoiY2MzZDk2ZmMtNDU5OC00ZWI5LWEwZDMtM2E3OTM3YWRiNTExIiwidCI6ImFlM2E5OTA2LTc4MWEtNDQ2YS1iZGI2LTYzNzdjMDllMmM2ZiIsImMiOjF9&pageName=ReportSectioneed2047ccf3ea2f7d6e8) | ₦527M ordered on Jumia Nigeria in 10 days, only **42.8% delivered**. Where did the rest go? | Power BI, DAX |
+| 🥚 [**Food Prices Analysis**](https://app.powerbi.com/view?r=eyJrIjoiODlmM2YwMDMtZmFhNS00YjFlLWJmOWEtZGNhNWFhYzY3ODhmIiwidCI6ImFlM2E5OTA2LTc4MWEtNDQ2YS1iZGI2LTYzNzdjMDllMmM2ZiIsImMiOjF9&pageName=ReportSectiond249853761dd7ae079cd) | Eggs held **₦44 for four years**, then doubled to ₦89 by May 2023 (NBS, 2017–2023) | Python, Power BI |
+| 🚗 [**Digital Campaign Analysis**](https://app.powerbi.com/view?r=eyJrIjoiOTg1MGNmZWEtZDMyZS00ZjlhLThlMzktY2ZlNTNiY2NhMTlmIiwidCI6ImFlM2E5OTA2LTc4MWEtNDQ2YS1iZGI2LTYzNzdjMDllMmM2ZiIsImMiOjF9&pageName=ReportSection05b07038381bc003b51b) | Kenya visited Autochek more than Nigeria; **77% of visits were mobile** | Power BI |
+| 💷 [**Sales Analysis**](https://app.powerbi.com/view?r=eyJrIjoiM2JkOWY3MTctNzY4ZS00Y2UzLWE3OTMtM2E5NGY0MWQyMTM3IiwidCI6ImFlM2E5OTA2LTc4MWEtNDQ2YS1iZGI2LTYzNzdjMDllMmM2ZiIsImMiOjF9&pageName=ReportSection) | £11.05M gross sales — wholesale alone is 47.4% | Excel, Power BI |
 
 ## 💼 Experience
 
