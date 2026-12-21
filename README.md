@@ -9,7 +9,7 @@
 📍 Lagos, Nigeria · 🌍 Open to remote roles with international employers and relocation with visa sponsorship
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassanmojeed/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_Projects-0d1117?style=for-the-badge&logo=githubpages&logoColor=40E0D0)](https://hassanmojeed.pages.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Projects-0d1117?style=for-the-badge&logo=githubpages&logoColor=40E0D0)](https://hassanmojeed.pages.dev/project/projects)
 
 </div>
 
@@ -57,7 +57,7 @@ End-to-end personal projects: raw data → Python cleaning/ETL → SQL/BigQuery 
 ## 🔗 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hassanmojeed-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassanmojeed/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-hassanmojeed.pages.dev-40E0D0?style=flat&logoColor=black)](https://hassanmojeed.pages.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-hassanmojeed.pages.dev-40E0D0?style=flat&logoColor=black)](https://hassanmojeed.pages.dev/project/projects)
 
 <div align="center">
 
